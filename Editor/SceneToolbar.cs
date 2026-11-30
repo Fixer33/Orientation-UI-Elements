@@ -4,6 +4,8 @@ using UnityEditor.Overlays;
 using UnityEngine;
 using UnityEngine.UIElements;
 
+#pragma warning disable CS0618 // The package is deprecated
+
 namespace OrientationElements.Editor
 {
     [Overlay(typeof(SceneView), "Orientation Elements tools", true)]

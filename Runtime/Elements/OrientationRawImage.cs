@@ -7,6 +7,7 @@ using UnityEngine.UI;
 namespace OrientationElements.Elements
 {
     [RequireComponent(typeof(RawImage))]
+    [System.Obsolete("Deprecated: use view variants (ViewEntry / ViewVariant with a LayoutCondition) from com.fixer33.ui-core 2.0.0 instead of prefabs with orientation snapshots. See this package's README.")]
     public class OrientationRawImage : OrientationElementBase<RawImage, OrientationRawImage.RawImageCache>
     {
         [Serializable]

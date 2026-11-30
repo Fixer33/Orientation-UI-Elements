@@ -6,6 +6,7 @@ namespace OrientationElements
 #if UNITY_EDITOR
     [ExecuteInEditMode]
 #endif
+    [System.Obsolete("Deprecated: use view variants (ViewEntry / ViewVariant with a LayoutCondition) from com.fixer33.ui-core 2.0.0 instead of prefabs with orientation snapshots. See this package's README.")]
     public abstract class OrientationElementBase<T, TT> : MonoBehaviour, IOrientationElement 
         where T : Component where TT : new()
     {
